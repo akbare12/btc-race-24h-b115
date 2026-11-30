@@ -20,6 +20,12 @@ k_vol 3.9, anchor offset -80 bps, TP +250 bps, SL -146 bps, stages 3, chunk $260
 - `vendor/makefun-bars.ts` — the kit SDK shim, copied byte for byte
 - `LICENSE` — MIT
 
+## Grade (grade-local, dev window)
+
+- Net PnL: **+$10.781569** (4 trades, win rate 100%, max drawdown 0.76%, 0 rejected)
+- Commit: `6026aafd5aabc8b55a5df22a8985c8e30ef0798b`
+- Action log: `99d603672b2c801d0afefe8e640d5d0e10ff11b47c09f3535c4a5bed6b3216bf`
+
 ## Run
 
 Grade locally with the kit's `makefun grade-local --kit <kit> --bot <repo> --driver process`. The bot speaks `agent-fun/bars-replay/v1` over NDJSON stdin/stdout and is fully deterministic: no clock, no environment, no randomness.
